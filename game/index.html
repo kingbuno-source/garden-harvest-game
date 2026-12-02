@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Garden Harvest — plant, water, harvest across three seasons</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #2c2118; }
+  body { display: flex; flex-direction: column; align-items: center; font-family: sans-serif; }
+  #game { width: 1280px; max-width: 100vw; height: auto; display: block; background: #a8d878; cursor: pointer; }
+  #help { color: #fff8e7; font-size: 13px; padding: 8px 12px; text-align: center; line-height: 1.5; }
+  #help b { color: #ffd94d; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<div id="help">
+  <b>GARDEN HARVEST</b> — Plant 6 crops across Spring, Summer and Autumn (30 days).
+  Click a bed to plant · <b>W</b> water · <b>E</b> harvest · <b>R</b> bug net · <b>Q</b> trowel ·
+  <b>1-6</b> pick a seed · click the shop to buy · <b>Space</b> ends the day.
+  Season crops sell for ×2. Aphids eat growth, weeds slow it — click them away.
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
